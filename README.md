@@ -1,6 +1,14 @@
 # SmartStock 📦
 
-d:\smartstock\assets\images\logo.png
+<p align="center">
+  <img src="screenshots/logo.png" width="180">
+</p>
+
+<h1 align="center">SmartStock</h1>
+
+<p align="center">
+Smart Inventory Assistant
+</p>
 
 **SmartStock** is an advanced, localized, and intelligent inventory and product expiration management application built with **Flutter**. It allows businesses and individuals to track products, manage clients, scan barcodes, and receive smart automated notifications before products expire.
 
@@ -27,7 +35,6 @@ d:\smartstock\assets\images\logo.png
 
 ## 📱 Screenshots
 
-Create a folder named `screenshots/` in the root of the repository and add the following images to display them here:
 
 | Splash Screen | Dashboard | Inventory |
 |:---:|:---:|:---:|
@@ -74,7 +81,7 @@ SmartStock uses a **Feature-First / Layered Architecture** using **Cubit/BLoC**:
 ### Steps
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/smartstock.git
+   git clone https://github.com/MahmoodNasher711/SmartStock.git
    cd smartstock
    ```
 
